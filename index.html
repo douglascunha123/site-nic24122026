@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211621">
+  <title>Nic & Douglas — 365 dias de nós</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <script defer src="js/config.js"></script>
+  <script defer src="js/memories.js"></script>
+  <script defer src="js/easter-egg.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" id="home" aria-label="Nic e Douglas, início"><span class="monogram">N<span>&</span>D</span><span class="brand-text">NIC & DOUGLAS<small>ÁLBUM DE 2026</small></span></a>
+    <button class="sound" id="sound" type="button" aria-pressed="false" hidden><span aria-hidden="true">♫</span> <span id="sound-label">Ligar música</span></button>
+    <span class="edition">EDIÇÃO <b>2026</b></span>
+  </header>
+  <main>
+    <section id="welcome" class="welcome" aria-labelledby="welcome-title">
+      <div id="collage" class="collage" aria-hidden="true"></div>
+      <div class="welcome-copy">
+        <div class="eyebrow"><span></span> UM ÁLBUM PARA VOCÊ <span></span></div>
+        <h1 id="welcome-title">365 dias<br><em>de nós.</em></h1>
+        <div class="intro-line" aria-hidden="true"><i></i>♡<i></i></div>
+        <h2>Nic, você se lembra de 2026?</h2>
+        <p>Um ano inteiro, milhares de momentos e uma pessoa que fez tudo valer a pena.</p>
+        <p class="sub">Preparei uma pequena viagem por alguns dos nossos momentos favoritos.</p>
+        <button class="primary" id="start" type="button">REVIVER NOSSAS LEMBRANÇAS <span aria-hidden="true">♡</span></button>
+      </div>
+      <div class="welcome-foot"><span>NIC & DOUGLAS</span><span>UMA HISTÓRIA EM FOTOS</span></div>
+    </section>
+    <section id="album" class="album screen" aria-labelledby="album-title" hidden>
+      <div class="album-top"><span class="eyebrow">O NOSSO ÁLBUM</span><span id="count" aria-live="polite"></span></div>
+      <div class="progress" role="progressbar" aria-label="Progresso do álbum" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="bar"></span></div>
+      <div class="memory-layout">
+        <figure class="photo-frame" id="frame">
+          <div class="photo-inner" id="photo-inner"><span class="loading" id="loading">Carregando lembrança…</span><img id="photo" alt=""><span class="photo-error" id="photo-error" hidden>Esta foto não foi encontrada. Você pode continuar o álbum.</span></div>
+          <figcaption><span>NIC & DOUGLAS</span><span id="photo-number"></span></figcaption>
+        </figure>
+        <div class="memory-copy" id="memory-copy">
+          <div class="eyebrow"><span></span> LEMBRANÇA <span id="memory-number"></span></div>
+          <h2 id="album-title" tabindex="-1"></h2>
+          <blockquote id="quote"></blockquote>
+          <p class="signature">Com amor, Douglas <span>♡</span></p>
+          <div class="navigation">
+            <button class="previous" id="prev" type="button" aria-label="Lembrança anterior">←</button>
+            <button class="primary" id="next" type="button">PRÓXIMA LEMBRANÇA <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="keyboard-hint">Use também as setas do teclado</p>
+        </div>
+      </div>
+    </section>
+    <section id="ending" class="center-screen screen" hidden>
+      <div class="end-card"><div class="eyebrow">O FIM DESTE ÁLBUM</div><div class="ornament">♡</div>
+        <h2 tabindex="-1">E parece que<br><em>foi ontem...</em></h2>
+        <p>De todas as lembranças que construímos em 2026, minha favorita ainda é saber que teremos muitas outras pela frente.</p>
+        <p>E que venha mais um capítulo da nossa história.</p>
+        <button class="primary" id="finish" type="button">ENCERRAR NOSSA VIAGEM <span>♡</span></button>
+        <button class="text-button" id="back-last" type="button">← Voltar à última foto</button>
+      </div>
+    </section>
+    <section id="surprise" class="center-screen screen surprise" hidden aria-label="Surpresa de Natal">
+      <div class="snow" id="snow" aria-hidden="true"></div>
+      <div class="end-card christmas-card">
+        <div class="tree" aria-hidden="true"><span>✦</span><i></i><i></i><i></i></div>
+        <div class="eyebrow">UMA ÚLTIMA SURPRESA</div>
+        <h2 tabindex="-1">Feliz Natal,<br><em>Nic!</em></h2>
+        <p>Que nunca faltem motivos para sorrir, sonhos para realizar e momentos para guardar.</p>
+        <p>E que o nosso maior presente continue sendo a oportunidade de viver muitas histórias juntos.</p>
+        <p class="signature">Com amor, Douglas ♡</p>
+        <div class="star-heart" aria-hidden="true">♥</div>
+        <button class="text-button" id="restart" type="button">↺ Rever o álbum</button>
+      </div>
+    </section>
+  </main>
+  <audio id="music" loop preload="none"></audio>
+  <div class="sr-only" id="announcement" aria-live="polite"></div>
+</body>
+</html>
+

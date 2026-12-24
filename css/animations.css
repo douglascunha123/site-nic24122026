@@ -1,0 +1,16 @@
+@keyframes float-in{from{opacity:0;scale:.88}to{opacity:1;scale:1}}
+@keyframes drift{0%,100%{translate:0 0}50%{translate:0 -8px}}
+@keyframes copy-in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes screen-in{from{opacity:0;filter:blur(5px)}to{opacity:1;filter:blur(0)}}
+@keyframes photo-fade{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:scale(1)}}
+@keyframes photo-slide{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:translateX(0)}}
+@keyframes photo-zoom{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:scale(1)}}
+@keyframes fall{to{transform:translate(25px,110vh);opacity:.25}}
+@keyframes glow{50%{filter:drop-shadow(0 0 12px #e5a6a6);transform:scale(1.12)}}
+.photo-inner img.enter-fade{animation:photo-fade .45s both}
+.photo-inner img.enter-slide{animation:photo-slide .45s both}
+.photo-inner img.enter-zoom{animation:photo-zoom .45s both}
+.memory-copy.animate{animation:copy-in .45s both}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+/* Luzes discretas no fundo do álbum */
+.ambient:after{content:'';position:absolute;inset:0;opacity:.32;background-image:radial-gradient(1px 1px at 14% 22%,#f9d8ad 90%,transparent),radial-gradient(1px 1px at 72% 18%,#f9d8ad 90%,transparent),radial-gradient(2px 2px at 43% 76%,#f9d8ad 70%,transparent);background-size:210px 230px,290px 270px,390px 320px}
